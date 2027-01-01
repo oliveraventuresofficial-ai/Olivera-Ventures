@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://olivera-ventures.pages.dev/sitemap.xml
